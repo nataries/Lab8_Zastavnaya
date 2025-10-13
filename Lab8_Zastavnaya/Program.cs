@@ -32,14 +32,23 @@
             //Console.WriteLine(anton.name);
             //Console.WriteLine(denis.name);
 
-            int a = 5;
-            int b = a;
-            b = 10;
-            Console.WriteLine(a);
-            Console.WriteLine(b);
+            //int a = 5;
+            //int b = a;
+            //b = 10;
+            //Console.WriteLine(a);
+            //Console.WriteLine(b);
+
+            Calculate(5);
 
         }
+        static void Calculate(int t)
+        {
+            object x = 6;
+            int y = 7;
+            int z = y + t;
+        }
     }
+    
     struct Person2 {
         public string name;
     }
